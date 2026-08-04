@@ -1,4 +1,4 @@
-# 📊 Retail Customer Behavior & Shopping Trends Analysis
+# 📊 Retail Customer Shopping Behavior Trends Analysis
 
 ## 📌 Overview
 
