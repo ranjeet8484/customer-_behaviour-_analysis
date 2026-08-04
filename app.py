@@ -2,12 +2,13 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 import os
+from datetime import datetime
 
 # ------------------------------------------------------------------
 # PAGE CONFIG
 # ------------------------------------------------------------------
 st.set_page_config(
-    page_title="Customer Behavior Dashboard",
+    page_title="Retail Customer Shopping Behavior Dashboard",
     page_icon="🛍️",
     layout="wide",
 )
@@ -259,4 +260,6 @@ with tabs[8]:
     st.plotly_chart(fig, use_container_width=True)
 
 st.divider()
-st.caption("Data: 3,900 customer transactions · Built with Streamlit + Plotly")
+st.caption(
+    f"Developed by Ranjeet Paswan | Python • Streamlit • Plotly • SQL | Last Updated: {datetime.now().strftime('%d %b %Y')}"
+)
